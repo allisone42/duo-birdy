@@ -1,0 +1,18 @@
+[
+  {
+    "id": "lesson-garden-basics",
+    "collectionId": "birds-europe",
+    "title": "Garden Basics",
+    "speciesIds": ["robin", "blackbird", "blue-tit", "great-tit"],
+    "quizTypes": ["image_mc"],
+    "questionCount": 5
+  },
+  {
+    "id": "lesson-garden-sounds",
+    "collectionId": "birds-europe",
+    "title": "Garden Sounds",
+    "speciesIds": ["robin", "blackbird", "blue-tit", "great-tit"],
+    "quizTypes": ["audio_mc"],
+    "questionCount": 5
+  }
+]

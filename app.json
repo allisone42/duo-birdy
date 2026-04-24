@@ -2,6 +2,7 @@
   "expo": {
     "name": "duo-birdy",
     "slug": "duo-birdy",
+    "scheme": "duobirdy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -25,6 +26,22 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }

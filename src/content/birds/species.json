@@ -1,0 +1,110 @@
+[
+  {
+    "id": "robin",
+    "collectionId": "birds-europe",
+    "commonName": "Robin",
+    "latinName": "Erithacus rubecula",
+    "difficulty": 1,
+    "confusers": ["blackbird", "redstart", "wren"],
+    "hints": ["orange-red breast", "small garden bird"]
+  },
+  {
+    "id": "blackbird",
+    "collectionId": "birds-europe",
+    "commonName": "Blackbird",
+    "latinName": "Turdus merula",
+    "difficulty": 1,
+    "confusers": ["song-thrush", "starling", "robin"],
+    "hints": ["dark plumage", "yellow beak on the male"]
+  },
+  {
+    "id": "blue-tit",
+    "collectionId": "birds-europe",
+    "commonName": "Blue Tit",
+    "latinName": "Cyanistes caeruleus",
+    "difficulty": 1,
+    "confusers": ["great-tit", "goldfinch", "wren"],
+    "hints": ["blue cap", "yellow belly"]
+  },
+  {
+    "id": "great-tit",
+    "collectionId": "birds-europe",
+    "commonName": "Great Tit",
+    "latinName": "Parus major",
+    "difficulty": 1,
+    "confusers": ["blue-tit", "chaffinch", "goldfinch"],
+    "hints": ["black head", "bold chest stripe"]
+  },
+  {
+    "id": "wren",
+    "collectionId": "birds-europe",
+    "commonName": "Wren",
+    "latinName": "Troglodytes troglodytes",
+    "difficulty": 2,
+    "confusers": ["robin", "dunnock", "blue-tit"],
+    "hints": ["tiny body", "tail held upright"]
+  },
+  {
+    "id": "goldfinch",
+    "collectionId": "birds-europe",
+    "commonName": "Goldfinch",
+    "latinName": "Carduelis carduelis",
+    "difficulty": 2,
+    "confusers": ["chaffinch", "greenfinch", "blue-tit"],
+    "hints": ["red face mask", "yellow wing patch"]
+  },
+  {
+    "id": "greenfinch",
+    "collectionId": "birds-europe",
+    "commonName": "Greenfinch",
+    "latinName": "Chloris chloris",
+    "difficulty": 2,
+    "confusers": ["goldfinch", "chaffinch", "great-tit"],
+    "hints": ["green body", "yellow flashes in wings"]
+  },
+  {
+    "id": "chaffinch",
+    "collectionId": "birds-europe",
+    "commonName": "Chaffinch",
+    "latinName": "Fringilla coelebs",
+    "difficulty": 2,
+    "confusers": ["greenfinch", "goldfinch", "great-tit"],
+    "hints": ["pink breast", "white wing bars"]
+  },
+  {
+    "id": "song-thrush",
+    "collectionId": "birds-europe",
+    "commonName": "Song Thrush",
+    "latinName": "Turdus philomelos",
+    "difficulty": 3,
+    "confusers": ["mistle-thrush", "blackbird", "starling"],
+    "hints": ["spotted chest", "warm brown back"]
+  },
+  {
+    "id": "mistle-thrush",
+    "collectionId": "birds-europe",
+    "commonName": "Mistle Thrush",
+    "latinName": "Turdus viscivorus",
+    "difficulty": 3,
+    "confusers": ["song-thrush", "blackbird", "starling"],
+    "hints": ["larger thrush", "paler spotted chest"]
+  },
+  {
+    "id": "starling",
+    "collectionId": "birds-europe",
+    "commonName": "Starling",
+    "latinName": "Sturnus vulgaris",
+    "difficulty": 2,
+    "confusers": ["blackbird", "song-thrush", "jackdaw"],
+    "hints": ["glossy dark plumage", "speckled body"]
+  },
+  {
+    "id": "redstart",
+    "collectionId": "birds-europe",
+    "commonName": "Redstart",
+    "latinName": "Phoenicurus phoenicurus",
+    "difficulty": 3,
+    "confusers": ["robin", "wren", "chaffinch"],
+    "hints": ["orange tail", "upright stance"]
+  }
+]

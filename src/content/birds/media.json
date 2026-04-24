@@ -1,0 +1,10 @@
+[
+  { "id": "robin-image-1", "speciesId": "robin", "kind": "image", "assetPath": "birds/robin_1.jpg" },
+  { "id": "robin-audio-1", "speciesId": "robin", "kind": "audio", "assetPath": "birds/robin_song_1.ogg" },
+  { "id": "blackbird-image-1", "speciesId": "blackbird", "kind": "image", "assetPath": "birds/blackbird_1.jpg" },
+  { "id": "blackbird-audio-1", "speciesId": "blackbird", "kind": "audio", "assetPath": "birds/blackbird_song_1.ogg" },
+  { "id": "blue-tit-image-1", "speciesId": "blue-tit", "kind": "image", "assetPath": "birds/blue_tit_1.jpg" },
+  { "id": "blue-tit-audio-1", "speciesId": "blue-tit", "kind": "audio", "assetPath": "birds/blue_tit_song_1.ogg" },
+  { "id": "great-tit-image-1", "speciesId": "great-tit", "kind": "image", "assetPath": "birds/great_tit_1.jpg" },
+  { "id": "great-tit-audio-1", "speciesId": "great-tit", "kind": "audio", "assetPath": "birds/great_tit_song_1.mp3" }
+]
